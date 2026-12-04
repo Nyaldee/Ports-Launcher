@@ -154,6 +154,8 @@ You can also add a `"github_token"`/`"gitlab_token"` key by hand to raise the Gi
 
 To fetch the catalog, themes, or announcements from another address, fill in the `"catalog_urls"`, `"themes_url"`, or `"announcement_url"` key (with Ports Launcher closed, or your edit gets overwritten). They must be `https://` links. Left empty, Ports Launcher uses its default addresses. `"catalog_urls"` is a list of catalogs to follow in addition to the default one, which is always downloaded: `"catalog_urls": ["https://example.com/catalog.json", "https://example.org/games.json"]`. Each address gets its own file (`catalog.json` for the default catalog, a name taken from the address for the others) and is updated on its own. Removing an address leaves its file in place: delete it, or turn it off in Settings → Library → Catalogs.
 
+To keep your ports elsewhere (another drive, the microSD card on a Steam Deck), fill in `"library_dir"` with a folder, with Ports Launcher closed: `"library_dir": "D:\\Games\\Ports"` (backslashes doubled, or `/` instead), or a path relative to Ports Launcher's folder. Ports are installed straight into that folder, which is created if its parent exists. Pick a folder used only by Ports Launcher: a subfolder named like a catalog entry counts as that port installed, and uninstalling the port deletes it. Installed ports aren't moved: move them yourself, they're found again by folder name. Left empty, or if the folder can't be used at startup (drive unplugged…), Ports Launcher uses the `Library` folder next to it, and says so in the second case.
+
 ## Credits
 
 - [SteamGridDB](https://www.steamgriddb.com/) for the box art used by catalog entries

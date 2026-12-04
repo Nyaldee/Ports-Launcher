@@ -154,6 +154,8 @@ Ports Launcher 的配置文件，包含已安装的版本和游戏时长、窗�
 
 如需从其他地址获取目录、主题或公告，请填写 `"catalog_urls"`、`"themes_url"` 或 `"announcement_url"` 键（请在关闭 Ports Launcher 后编辑，否则修改会被覆盖）。链接必须以 `https://` 开头。留空时，Ports Launcher 使用默认地址。`"catalog_urls"` 列出除默认目录（始终会下载）之外要使用的目录：`"catalog_urls": ["https://example.com/catalog.json", "https://example.org/games.json"]`。每个地址都有自己的文件（默认目录为 `catalog.json`，其他的取自地址），并单独更新。移除地址后文件会保留：请删除该文件，或在设置 → 游戏库 → 目录中将其关闭。
 
+如需把移植放在其他位置（另一块硬盘，或 Steam Deck 的 microSD 卡），请在关闭 Ports Launcher 后，在 `"library_dir"` 中填写一个文件夹：`"library_dir": "D:\\Games\\Ports"`（反斜杠需写两次，或改用 `/`），也可以填写相对于 Ports Launcher 文件夹的路径。移植会直接安装到该文件夹中；如果它不存在但上级文件夹存在，会自动创建。请选择一个只供 Ports Launcher 使用的文件夹：与目录条目同名的子文件夹会被视为已安装的该移植，卸载该移植时会将其删除。已安装的移植不会被移动：请自行移动，它们会按文件夹名重新识别。留空时，或启动时该文件夹无法使用（例如硬盘未连接），Ports Launcher 会使用旁边的 `Library` 文件夹，后一种情况会给出提示。
+
 ## 致谢
 
 - [SteamGridDB](https://www.steamgriddb.com/)，提供目录条目使用的封面
