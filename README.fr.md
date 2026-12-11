@@ -84,6 +84,7 @@ Ouvre-le depuis le bouton **◯** de la barre de titre (ou `Y` à la manette). L
 **Apparence**
 
 - **Thèmes** et **Langue** listent tous les thèmes et toutes les langues directement dans le menu, en commençant sur celui en cours, et la recherche des réglages les trouve aussi. Pour Thèmes, déplacer la sélection (survol souris, ou `↑`/`↓`/le stick de la manette) prévisualise instantanément sur toute l'appli ; en choisir un l'enregistre dans `state.json`, et revenir en arrière sans choisir (`Échap`) remet le thème enregistré. Langue change la langue de l'interface immédiatement à la sélection, menu compris, sans redémarrage. Dans les deux cas, le menu reste ouvert pour en essayer un autre.
+- **Accélération matérielle** est désactivée par défaut — le processeur dessine la fenêtre, léger même sur les PC modestes et ceux sans pilote OpenGL, sans les animations d'allumage et de plein écran. Activée, c'est la carte graphique, avec ses animations. Ports Launcher redémarre pour l'appliquer. Si la fenêtre ne peut s'ouvrir avec l'accélération, il la désactive et redémarre de lui-même.
 
 **Bibliothèque**
 

@@ -84,6 +84,7 @@ Open it from the **◯** button in the title bar (or `Y` on a controller). Setti
 **Appearance**
 
 - **Themes** and **Language** list every theme and language right in the menu, starting on the one in use, and searching the settings finds them too. For Themes, moving the selection (mouse hover, or `↑`/`↓`/the controller stick) previews it instantly across the whole app; picking one saves it to `state.json`, and going back without picking (`Escape`) reverts to the saved theme. Language switches the UI immediately on selection, menu included, no restart needed. Either way the menu stays open, so you can try another one.
+- **Hardware Acceleration** is off by default — the processor draws the window, light even on low-end PCs and on those without an OpenGL driver, without the power-on and fullscreen animations. Turned on, the graphics card draws it, with its animations. Ports Launcher restarts to apply it. If the window can't open with acceleration, it turns it off and restarts by itself.
 
 **Library**
 
